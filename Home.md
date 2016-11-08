@@ -20,6 +20,7 @@
 ![devicename](https://cloud.githubusercontent.com/assets/11733022/20089961/1ef6cb62-a5c5-11e6-908f-57f76b33716f.png)
 
 9) Run all tests using NUnit Test Adapter
+
 ![runalltests](https://cloud.githubusercontent.com/assets/11733022/20090053/bd2eed32-a5c5-11e6-8b44-c374eba0e05d.png)
 
 10) Results of tests execution would be looks like on screenshot.
