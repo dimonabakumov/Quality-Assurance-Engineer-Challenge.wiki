@@ -24,3 +24,4 @@
 ![runalltests](https://cloud.githubusercontent.com/assets/11733022/20090053/bd2eed32-a5c5-11e6-8b44-c374eba0e05d.png)
 
 10) Results of tests execution would be looks like on screenshot.
+![resultsofexecution](https://cloud.githubusercontent.com/assets/11733022/20091879/04c1ac70-a5d0-11e6-9956-9c0a6f766fa7.png)
